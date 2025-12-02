@@ -28,7 +28,7 @@
 
 1. backbone 和 RPN 均冻结
 
-1. 用 RPN 产生的 proposal 训练 Fast R-CNN
+1. 用 RPN 产生的 proposal 训练 Fast R-CNN的ROI Pooling之后的全连接部分
 
 ### 步骤 3：固定 Fast R-CNN，微调 RPN
 
